@@ -1,4 +1,9 @@
 require("oil").setup({
+    columns = {
+        "icon",
+        "permissions",
+        "size",
+    },
     keymaps = {
         -- TODO: put a small note that I can use `g?` for help
         -- TODO: change `_` opens Oil in util.root()

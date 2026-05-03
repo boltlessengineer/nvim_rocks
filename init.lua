@@ -52,3 +52,10 @@ query.add_directive("set-lang-from-mimetype!", function(match, _, bufnr, pred, m
         metadata["injection.language"] = parts[#parts]
     end
 end, { force = true, all = false })
+
+vim.g.diffs = {
+    integrations = {
+        neojj = true,
+        gitsigns = true,
+    }
+}

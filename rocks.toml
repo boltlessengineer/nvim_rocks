@@ -93,7 +93,7 @@ tree-sitter-bash = "0.0.40"
 github-nvim-theme= "1.1.2"
 # luautf8 = "0.1.6"
 
-# "sense.nvim" = "1.0.1"
+"sense.nvim" = "1.0.1"
 "rest.nvim"= "3.12.0"
 # "zeta.nvim"= "rocksdev"
 # tree-sitter-janet_simple = "0.0.33"
@@ -101,6 +101,7 @@ github-nvim-theme= "1.1.2"
 nvim-parinfer = "1.2.0"
 "grapple.nvim" = "0.30.0"
 neogen = "2.20.0"
+tree-sitter-svelte = "0.0.33"
 
 [plugins."janet.vim"]
 git = "janet-lang/janet.vim"
@@ -109,6 +110,10 @@ rev = "67075b190a44310df356137e35cc1949782b20e0"
 [plugins.vim-suda]
 git = "lambdalisue/vim-suda"
 rev = "v1.2.4"
+
+[plugins."diffs.nvim"]
+git = "barrettruth/diffs.nvim"
+rev = "v0.3.3"
 
 # [plugins."xcodebuild.nvim"]
 # git = "wojciech-kulik/xcodebuild.nvim"

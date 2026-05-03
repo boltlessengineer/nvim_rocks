@@ -59,3 +59,4 @@ vim.g.diffs = {
         gitsigns = true,
     }
 }
+vim.lsp.enable("rust_analyzer")

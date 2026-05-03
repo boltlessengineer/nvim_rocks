@@ -94,13 +94,6 @@ return {
     sourcekit = {},
     svelte = {},
     ruff = {},
-    rust_analyzer = {
-        cargo = {
-            buildScripts = {
-                -- enable = true,
-            },
-        },
-    },
     -- volar = {
     --     filetypes = {
     --         "javascript",

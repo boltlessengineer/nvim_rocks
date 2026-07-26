@@ -60,3 +60,4 @@ vim.g.diffs = {
     }
 }
 vim.lsp.enable("rust_analyzer")
+vim.lsp.enable("svelte")

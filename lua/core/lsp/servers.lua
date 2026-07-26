@@ -92,7 +92,6 @@ return {
         },
     },
     sourcekit = {},
-    svelte = {},
     ruff = {},
     -- volar = {
     --     filetypes = {

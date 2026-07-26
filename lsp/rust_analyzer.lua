@@ -4,10 +4,10 @@ return {
     cmd = { "rust-analyzer" },
     settings = {
         ["rust-analyzer"] = {
-            cargo = {
-            },
-            check = {
-            },
+            -- cargo = {
+            -- },
+            -- check = {
+            -- },
             checkOnSave = true,
         },
     },

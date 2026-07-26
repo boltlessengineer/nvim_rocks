@@ -5,7 +5,7 @@ vim.o.clipboard = "unnamedplus"
 vim.o.cmdheight = 1
 -- due to stevearc/quicker.nvim#21 issue
 vim.o.cmdwinheight = 8
-vim.o.colorcolumn = "80"
+vim.o.colorcolumn = "101"
 vim.o.completeopt = "menu,menuone,popup"
 vim.opt.completeopt:append("fuzzy")
 vim.o.conceallevel = 0
@@ -83,6 +83,7 @@ vim.o.splitbelow = true
 vim.o.splitright = true
 vim.o.tabstop = 4
 vim.o.termguicolors = true
+-- vim.o.textwidth = 100
 vim.o.timeoutlen = 500
 vim.o.undofile = true
 vim.o.undolevels = 10000

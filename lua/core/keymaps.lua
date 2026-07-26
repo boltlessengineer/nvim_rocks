@@ -77,6 +77,7 @@ vim.keymap.set({ "n", "x" }, "[w", function() vim.diagnostic.jump({ count = -1, 
 
 -- format
 vim.keymap.set("n", "<leader>cf", "<cmd>Format<cr>", { desc = "Format" })
+vim.keymap.set({ "n", "x" }, "ga", "<plug>(EasyAlign)", { desc = "Align" })
 
 -- snippets
 vim.keymap.set({ "i", "s" }, "<c-l>", function()

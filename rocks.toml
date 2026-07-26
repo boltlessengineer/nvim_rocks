@@ -115,6 +115,10 @@ rev = "v1.2.4"
 git = "barrettruth/diffs.nvim"
 rev = "v0.3.3"
 
+[plugins.vim-easy-align]
+git = "junegunn/vim-easy-align"
+rev = "2.10.0"
+
 # [plugins."xcodebuild.nvim"]
 # git = "wojciech-kulik/xcodebuild.nvim"
 # rev = "v5.3.0"
